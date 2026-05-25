@@ -1,8 +1,15 @@
-import PublicNavebar from "@/components/shared/PublicNavebar";
+import Hero from "@/components/home/Hero";
+import { HowItWorks } from "@/components/home/HowItWorks";
+import WhyUs from "@/components/home/WhyUs";
+
 
 
 export default function Home() {
   return (
-    <PublicNavebar />
+    <div>
+      <Hero />
+      <WhyUs />
+      <HowItWorks />
+    </div>
   );
 }
